@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Azzahra Amara is a data and AI professional working across forecasting, statistical modeling, LLM/RAG automation, analytics, and geospatial data.">
+<meta name="theme-color" content="#F7F6F2">
+<meta property="og:title" content="Azzahra Amara — Data & AI Professional">
+<meta property="og:description" content="Data science, forecasting, LLM/RAG automation, and analytics. Experience, projects, and certificates.">
+<meta property="og:type" content="website">
+<!-- TODO: after deploying, replace with the full address, e.g. https://yourdomain.com/assets/og-image.png -->
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Azzahra Amara — Data & AI Professional</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f7f6f2; --band:#edebe4; --text:#1f1f1d; --muted:#6b6b66; --accent:#2f4a3c; --line:#dddbd3;
+  --w:1120px; --r:18px; --r-lg:30px; --gutter:clamp(20px,5vw,48px);
+  font-family:"IBM Plex Sans",Arial,sans-serif; color:var(--text); background:var(--bg);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;font-size:16px;line-height:1.65;background:var(--bg)}
+a{color:inherit;text-underline-offset:.22em;transition:color 160ms,background-color 160ms,border-color 160ms}
+a:hover{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+h1,h2,h3,p,figure,ul,ol{margin-top:0}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:500}
+.wrap{width:min(var(--w),calc(100% - var(--gutter)*2));margin-inline:auto}
+.skip{position:absolute;top:8px;left:8px;padding:8px 12px;background:var(--bg);color:var(--accent);transform:translateY(-150%);z-index:10}
+.skip:focus{transform:none}
+
+/* header */
+.header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
+.brand{font-family:"Newsreader",Georgia,serif;font-size:1.75rem;font-weight:500;text-decoration:none;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}
+.nav a{padding:7px 12px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.nav a:hover{background:var(--band);color:var(--accent)}
+.nav a[aria-current=true],.nav a[aria-current=true]:hover{background:var(--accent);color:#fff}
+
+/* language toggle */
+.lang{display:inline-flex;margin-left:18px;flex:none;padding:2px;border:1px solid var(--line);border-radius:999px;text-transform:none}
+.lang button{padding:2px 12px;border:0;border-radius:999px;background:none;color:var(--muted);font:inherit;font-size:.78rem;font-weight:500;letter-spacing:.06em;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--accent);color:#fff}
+.lang button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* shared */
+section[id]{scroll-margin-top:68px}
+.section{padding-block:clamp(64px,9vw,104px)}
+.band{margin-inline:clamp(10px,2vw,28px);border-radius:var(--r-lg);background:var(--band)}
+.head{margin-bottom:44px}
+.eyebrow{margin-bottom:6px;color:var(--accent);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.title{margin-bottom:0;font-size:clamp(2.1rem,4.4vw,3rem);letter-spacing:-.025em;line-height:1.12}
+.btn{display:inline-block;padding:13px 30px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:#fff;font-size:.88rem;font-weight:500;letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
+.btn:hover{background:var(--bg);color:var(--accent)}
+.link{color:var(--accent);font-weight:500}
+
+/* hero */
+.hero-band{position:relative;overflow:hidden}
+.hero-band .bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 100%);mask-image:linear-gradient(to bottom,#000 72%,transparent 100%)}
+.hero-band .hero{position:relative;z-index:1}
+
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(40px,8vw,110px);min-height:min(78vh,720px);padding-block:clamp(56px,8vw,96px)}
+.hello{margin-bottom:10px;color:var(--accent);font-weight:600}
+h1{margin-bottom:12px;font-size:clamp(3rem,7vw,5.2rem);letter-spacing:-.045em;line-height:1}
+.role{margin-bottom:22px;font-family:"Newsreader",Georgia,serif;font-size:1.5rem;color:var(--muted)}
+.summary{max-width:560px;margin-bottom:30px;color:var(--muted);font-size:1.05rem}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.hero-actions ul{display:flex;gap:6px 22px;margin:0;padding:0;list-style:none}
+.visual{position:relative;justify-self:start;width:min(100%,430px)}
+.portrait{position:relative;z-index:1;margin:0;aspect-ratio:4/5}
+/* soft edges: the photo fades into the page on the sides and at the bottom */
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;
+  -webkit-mask-image:linear-gradient(to bottom,#000 58%,transparent 92%),linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to bottom,#000 58%,transparent 92%),linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);
+  mask-composite:intersect}
+
+/* focus */
+.focus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.focus li{display:flex;flex-direction:column;gap:10px;padding:28px 26px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.focus h3{margin-bottom:0;font-size:1.55rem;line-height:1.2}
+.focus p:not(.with){font-size:.95rem}
+.focus p{margin:0;color:var(--muted)}
+.focus .with{margin-top:auto;padding-top:10px;color:var(--accent);font-size:.85rem;font-weight:500}
+.focus,.cards,.certs{margin:0;padding:0;list-style:none}
+.tools{margin:36px 0 0;color:var(--muted)}
+.tools strong{color:var(--text);font-weight:600}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;padding:28px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.card.current{border-color:var(--accent)}
+.when{margin-bottom:18px;color:var(--accent);font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.card h3{margin-bottom:4px;font-size:1.4rem;line-height:1.25}
+.org{margin-bottom:16px;color:var(--muted);font-size:.92rem}
+.card ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.95rem}
+.card li{margin-bottom:8px;padding-left:2px}
+.more{margin-top:24px}
+.more summary{width:fit-content;color:var(--accent);cursor:pointer;font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.more .less,.more[open] .moretxt{display:none}
+.more[open] .less{display:inline}
+.more .cards{margin-top:24px}
+
+
+/* projects */
+.projects{display:flex;gap:24px;margin:0 -2px;padding:2px 2px 18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.projects>li{flex:0 0 calc((100% - 24px) / 2.15);min-width:0;scroll-snap-align:start}
+.head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.arrows{display:flex;gap:10px}
+.arrow{width:46px;height:46px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--accent);font:inherit;font-size:1.2rem;line-height:1;cursor:pointer;transition:background-color 160ms,border-color 160ms,color 160ms}
+.arrow:hover:not(:disabled){border-color:var(--accent);background:var(--accent);color:#fff}
+#experience .card{display:flex;flex-direction:column}
+.card-with{margin:auto 0 0;min-height:7.8rem;box-sizing:border-box;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.card>ul{margin-bottom:18px}
+.card-with span{display:block;margin-bottom:4px;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.logo{flex:none;width:48px;height:48px;border:1px solid var(--line);border-radius:12px;background:#fff;object-fit:contain}
+.logo.mono{display:grid;place-items:center;background:var(--band);color:var(--accent);font-size:.72rem;font-weight:600;letter-spacing:.06em}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}
+.card-top .when{margin:0}
+.edu-head{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.edu-head h3,.edu-head .thesis-label{margin:0!important}
+.edu-head .thesis-label{margin-bottom:2px!important}
+.arrow{display:grid;place-items:center;padding:0}
+.arrow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.arrow:disabled{opacity:.35;cursor:default}
+.project{display:flex;flex-direction:column;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.project img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);transition:transform 200ms,box-shadow 200ms}
+.project:hover img{transform:translateY(-3px)}
+.project:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:var(--r)}
+.project .meta{margin:18px 0 6px;color:var(--muted);font-size:.85rem;letter-spacing:.04em}
+.project h3{margin-bottom:8px;font-size:1.5rem;line-height:1.25}
+.project p{margin-bottom:10px;color:var(--muted)}
+.project .stack{font-size:.88rem;color:var(--text)}
+.project .open{margin-top:auto;padding-top:6px;color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+.project:hover .open{text-decoration-thickness:2px}
+
+/* dialog */
+dialog{width:min(720px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:0;border-radius:var(--r-lg);background:var(--bg);color:var(--text);overflow:auto}
+dialog::backdrop{background:rgba(31,31,29,.55)}
+.dlg{padding:clamp(22px,4vw,40px)}
+.dlg-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px}
+.dlg h2{margin:0;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.15;letter-spacing:-.02em}
+.dlg .meta{margin:0 0 6px;color:var(--muted);font-size:.85rem}
+.dlg-close{flex:none;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--text);font:inherit;font-size:.85rem;cursor:pointer}
+.dlg-close:hover{border-color:var(--accent);color:var(--accent)}
+.dlg img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-bottom:28px;border-radius:var(--r)}
+.dlg h3{margin:0 0 8px;color:var(--accent);font-family:"IBM Plex Sans",Arial,sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.dlg section{margin-bottom:24px}
+.dlg section p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{padding:4px 14px;border:1px solid var(--line);border-radius:999px;background:var(--band);font-size:.9rem}
+.dlg img.full{height:auto;aspect-ratio:auto;object-fit:contain;background:var(--band)}
+.dlg img.dark{background:#0d1426}
+.dlg img.tall{height:min(70vh,640px);width:100%}
+.results{display:flex;gap:14px;margin:0;padding:0 0 8px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory}
+.results li{flex:0 0 min(210px,62%);scroll-snap-align:start}
+.results button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:var(--r);background:var(--bg);cursor:zoom-in;overflow:hidden;font:inherit;color:inherit;text-align:left}
+.results img{display:block;width:100%;height:300px;aspect-ratio:auto;object-fit:cover;object-position:top;margin:0;border-radius:0}
+.results span{display:block;padding:10px 12px;font-size:.82rem;color:var(--muted)}
+#lightbox{border:0;border-radius:var(--r-lg);padding:14px;background:var(--bg);max-width:min(92vw,560px);max-height:92vh;overflow:auto}
+#lightbox.long{width:min(92vw,820px);max-width:min(92vw,820px)}
+#lightbox.long img{max-height:none;width:100%}
+#lightbox button{position:sticky;bottom:0}
+#lightbox::backdrop{background:rgba(31,31,29,.55)}
+#lightbox img{display:block;max-width:100%;max-height:82vh;margin:0 auto;border-radius:var(--r)}
+#lightbox button{display:block;margin:12px auto 0}
+.dlg .btn{margin-top:4px}
+
+/* education / certs */
+.edu{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:32px clamp(32px,7vw,88px)}
+.grad{width:min(100%,400px);margin:0;aspect-ratio:4/5}
+.grad img{display:block;width:100%;height:100%;object-fit:cover;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 8%,#000 66%,transparent 98%),linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to bottom,transparent 0,#000 8%,#000 66%,transparent 98%),linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%);
+  mask-composite:intersect}
+.edu-text .eyebrow{margin-bottom:10px}
+.thesis-box{margin-top:32px;padding:24px 26px;border:1px solid var(--line);border-radius:var(--r);background:var(--band)}
+.edu h3{margin-bottom:4px;font-size:1.8rem}
+.edu p{margin-bottom:6px;color:var(--muted)}
+.edu .yr{color:var(--accent);font-weight:600}
+.thesis-link{display:inline-block;margin-top:16px}
+.study-wrap{margin-top:56px}
+.study-card{padding:28px 30px;border:1px solid var(--line);border-radius:var(--r);background:var(--band)}
+.study-card h3{margin:0;font-size:1.5rem}
+.study-card .edu-head{margin-bottom:14px}
+.study-sub{margin:20px 0 8px!important;color:var(--text);font-weight:600;font-size:.95rem}
+.study-list{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.95rem}
+.study-list li{margin-bottom:6px}
+.study-title{margin:0 0 2px;font-family:"Newsreader",Georgia,serif;font-size:1.3rem;line-height:1.35;color:var(--text)!important}
+.study-by{margin:0 0 10px;font-size:.9rem}
+.study-note{margin:0;color:var(--muted);font-size:.95rem}
+.study-docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.thesis-label{margin-bottom:6px!important;color:var(--accent)!important;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.thesis{font-family:"Newsreader",Georgia,serif;font-size:1.3rem;line-height:1.45;color:var(--text)!important}
+.certs{border-top:1px solid var(--line)}
+.certs li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pill{padding:6px 16px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:.85rem;font-weight:500;text-decoration:none;white-space:nowrap}
+.pill:hover{background:var(--accent);color:#fff}
+.certs .name{font-weight:500}
+.certs .by,.certs .date{color:var(--muted)}
+
+/* contact */
+.contact{margin:12px clamp(10px,2vw,28px) 12px;border-radius:var(--r-lg);background:var(--accent);color:#f7f6f2}
+.contact .eyebrow{color:#cdd9d1}
+.contact .big{display:inline-block;margin-bottom:36px;font-family:"Newsreader",Georgia,serif;font-size:clamp(1.7rem,5vw,3.2rem);letter-spacing:-.02em;line-height:1.15;word-break:break-word}
+.contact a{color:#f7f6f2}
+.contact a:hover{color:#fff;text-decoration-thickness:2px}
+.contact ul{display:flex;flex-wrap:wrap;gap:8px 32px;margin:0;padding:0;list-style:none}
+.footer{display:flex;justify-content:space-between;gap:20px;padding-block:22px 30px;color:var(--muted);font-size:.88rem}
+.footer p{margin:0}
+
+@media (max-width:1000px){
+  .focus{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand lang" "nav lang";column-gap:20px;row-gap:2px;align-items:center;padding-block:10px;min-height:0}
+  .brand{grid-area:brand}
+  .nav{grid-area:nav;margin-left:0;overflow-x:auto;scrollbar-width:none;font-size:.76rem}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{padding:6px 11px}
+  .lang{grid-area:lang;align-self:center;margin-left:0}
+  section[id]{scroll-margin-top:96px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards:not(.projects)>li:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media (max-width:680px){
+  .hero{grid-template-columns:1fr;min-height:0;gap:28px}
+  .visual{width:min(100%,340px);justify-self:center;margin-inline:auto}
+  .cards,.edu,.focus{grid-template-columns:1fr}
+  .projects>li{flex-basis:86%}
+  .edu{gap:28px}
+  .grad{width:min(100%,320px);margin-inline:auto;justify-self:center}
+  .certs li{grid-template-columns:1fr;justify-items:start}
+  .footer{flex-direction:column;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#home">Azzahra Amara</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#focus">Focus</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="id" aria-pressed="false">ID</button></span>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero-band" id="home">
+    <svg class="bg" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <g stroke="#2f4a3c" stroke-width="1" opacity=".045"><path d="M0 90H1440"/><path d="M0 180H1440"/><path d="M0 270H1440"/><path d="M0 360H1440"/><path d="M0 450H1440"/><path d="M0 540H1440"/><path d="M0 630H1440"/><path d="M120 0V720"/><path d="M240 0V720"/><path d="M360 0V720"/><path d="M480 0V720"/><path d="M600 0V720"/><path d="M720 0V720"/><path d="M840 0V720"/><path d="M960 0V720"/><path d="M1080 0V720"/><path d="M1200 0V720"/><path d="M1320 0V720"/></g>
+      <g fill="#2f4a3c" opacity=".05"><rect x="20" y="598" width="26" height="122"/><rect x="64" y="642" width="26" height="78"/><rect x="108" y="579" width="26" height="141"/><rect x="152" y="668" width="26" height="52"/><rect x="196" y="662" width="26" height="58"/><rect x="240" y="656" width="26" height="64"/><rect x="284" y="587" width="26" height="133"/><rect x="328" y="666" width="26" height="54"/><rect x="372" y="551" width="26" height="169"/><rect x="416" y="626" width="26" height="94"/><rect x="460" y="671" width="26" height="49"/><rect x="504" y="658" width="26" height="62"/><rect x="548" y="569" width="26" height="151"/><rect x="592" y="573" width="26" height="147"/><rect x="636" y="663" width="26" height="57"/><rect x="680" y="619" width="26" height="101"/><rect x="724" y="657" width="26" height="63"/><rect x="768" y="572" width="26" height="148"/><rect x="812" y="665" width="26" height="55"/><rect x="856" y="649" width="26" height="71"/><rect x="900" y="623" width="26" height="97"/><rect x="944" y="665" width="26" height="55"/><rect x="988" y="579" width="26" height="141"/><rect x="1032" y="668" width="26" height="52"/><rect x="1076" y="624" width="26" height="96"/><rect x="1120" y="669" width="26" height="51"/><rect x="1164" y="646" width="26" height="74"/><rect x="1208" y="606" width="26" height="114"/><rect x="1252" y="573" width="26" height="147"/><rect x="1296" y="644" width="26" height="76"/><rect x="1340" y="650" width="26" height="70"/><rect x="1384" y="602" width="26" height="118"/></g>
+      <polyline points="0,610 130,570 250,590 380,520 500,540 630,470 760,490 890,410 1020,430 1150,340 1290,360 1440,280" fill="none" stroke="#2f4a3c" stroke-width="2.4" stroke-linejoin="round" opacity=".15"/>
+      <g fill="#f7f6f2" stroke="#2f4a3c" stroke-width="2" opacity=".24"><circle cx="130" cy="570" r="5"/><circle cx="380" cy="520" r="5"/><circle cx="630" cy="470" r="5"/><circle cx="890" cy="410" r="5"/><circle cx="1150" cy="340" r="5"/><circle cx="1440" cy="280" r="5"/></g>
+      <polyline points="0,660 150,640 290,655 430,600 570,615 710,560 850,575 990,520 1130,535 1270,470 1440,440" fill="none" stroke="#2f4a3c" stroke-width="1.8" stroke-dasharray="2 9" stroke-linecap="round" opacity=".18"/>
+      <g transform="translate(0,-80)" fill="none" stroke="#2f4a3c" stroke-width="1.4" opacity=".15"><circle cx="917" cy="289" r="3.5"/><circle cx="900" cy="273" r="3.5"/><circle cx="929" cy="208" r="3"/><circle cx="954" cy="199" r="3.5"/><circle cx="961" cy="276" r="5"/><circle cx="962" cy="245" r="5"/><circle cx="977" cy="221" r="3.5"/><circle cx="977" cy="269" r="3.5"/><circle cx="983" cy="249" r="4"/><circle cx="1023" cy="236" r="4"/><circle cx="1030" cy="206" r="3"/><circle cx="1021" cy="232" r="5"/><circle cx="1036" cy="260" r="4"/><circle cx="1047" cy="222" r="5"/><circle cx="1052" cy="242" r="3"/><circle cx="1097" cy="227" r="4"/><circle cx="1095" cy="239" r="4"/><circle cx="1117" cy="222" r="5"/><circle cx="1102" cy="155" r="4"/><circle cx="1140" cy="230" r="3"/><circle cx="1125" cy="231" r="4"/><circle cx="1170" cy="222" r="5"/><circle cx="1164" cy="223" r="5"/><circle cx="1180" cy="130" r="5"/><circle cx="1192" cy="146" r="3"/><circle cx="1213" cy="129" r="3.5"/><circle cx="1212" cy="135" r="3.5"/><circle cx="1231" cy="166" r="5"/><circle cx="1223" cy="133" r="5"/><circle cx="1255" cy="179" r="4"/><circle cx="1250" cy="161" r="4"/><circle cx="1280" cy="148" r="5"/><circle cx="1280" cy="119" r="3"/><circle cx="1289" cy="115" r="3.5"/><circle cx="1304" cy="94" r="5"/><circle cx="1313" cy="123" r="4"/><circle cx="1314" cy="105" r="5"/><circle cx="1360" cy="131" r="4"/><circle cx="1346" cy="168" r="3"/><circle cx="1379" cy="164" r="5"/></g>
+      <path transform="translate(0,-80)" d="M880 270L1420 96" stroke="#2f4a3c" stroke-width="1.5" stroke-dasharray="3 8" stroke-linecap="round" opacity=".2"/>
+      <path d="M40 330C120 330 150 330 190 300S250 120 300 120S370 300 410 330C450 330 480 330 560 330" fill="none" stroke="#2f4a3c" stroke-width="1.8" opacity=".1"/>
+      <g fill="#2f4a3c" opacity=".14"><circle cx="40" cy="40" r="2"/><circle cx="40" cy="62" r="2"/><circle cx="40" cy="84" r="2"/><circle cx="40" cy="106" r="2"/><circle cx="62" cy="40" r="2"/><circle cx="62" cy="62" r="2"/><circle cx="62" cy="84" r="2"/><circle cx="62" cy="106" r="2"/><circle cx="84" cy="40" r="2"/><circle cx="84" cy="62" r="2"/><circle cx="84" cy="84" r="2"/><circle cx="84" cy="106" r="2"/><circle cx="106" cy="40" r="2"/><circle cx="106" cy="62" r="2"/><circle cx="106" cy="84" r="2"/><circle cx="106" cy="106" r="2"/><circle cx="128" cy="40" r="2"/><circle cx="128" cy="62" r="2"/><circle cx="128" cy="84" r="2"/><circle cx="128" cy="106" r="2"/><circle cx="150" cy="40" r="2"/><circle cx="150" cy="62" r="2"/><circle cx="150" cy="84" r="2"/><circle cx="150" cy="106" r="2"/><circle cx="1260" cy="610" r="2"/><circle cx="1260" cy="632" r="2"/><circle cx="1260" cy="654" r="2"/><circle cx="1260" cy="676" r="2"/><circle cx="1282" cy="610" r="2"/><circle cx="1282" cy="632" r="2"/><circle cx="1282" cy="654" r="2"/><circle cx="1282" cy="676" r="2"/><circle cx="1304" cy="610" r="2"/><circle cx="1304" cy="632" r="2"/><circle cx="1304" cy="654" r="2"/><circle cx="1304" cy="676" r="2"/><circle cx="1326" cy="610" r="2"/><circle cx="1326" cy="632" r="2"/><circle cx="1326" cy="654" r="2"/><circle cx="1326" cy="676" r="2"/><circle cx="1348" cy="610" r="2"/><circle cx="1348" cy="632" r="2"/><circle cx="1348" cy="654" r="2"/><circle cx="1348" cy="676" r="2"/><circle cx="1370" cy="610" r="2"/><circle cx="1370" cy="632" r="2"/><circle cx="1370" cy="654" r="2"/><circle cx="1370" cy="676" r="2"/></g>
+      <g stroke="#2f4a3c" stroke-width="1.3" opacity=".14"><path d="M560 70L640 120"/><path d="M640 120L720 60"/><path d="M720 60L800 130"/><path d="M640 120L700 190"/><path d="M700 190L600 200"/><path d="M600 200L640 120"/><path d="M800 130L700 190"/></g>
+      <g fill="#f7f6f2" stroke="#2f4a3c" stroke-width="1.7" opacity=".24"><circle cx="560" cy="70" r="6"/><circle cx="640" cy="120" r="6"/><circle cx="720" cy="60" r="6"/><circle cx="800" cy="130" r="6"/><circle cx="700" cy="190" r="6"/><circle cx="600" cy="200" r="6"/></g>
+      <g fill="none" stroke="#2f4a3c" stroke-width="12" transform="rotate(-90 1350 520)" opacity=".13"><circle cx="1350" cy="520" r="38" stroke-dasharray="105.8 238.8" stroke-dashoffset="0.0" opacity="0.9"/><circle cx="1350" cy="520" r="38" stroke-dasharray="62.9 238.8" stroke-dashoffset="-109.8" opacity="0.6"/><circle cx="1350" cy="520" r="38" stroke-dasharray="34.2 238.8" stroke-dashoffset="-176.7" opacity="0.4"/><circle cx="1350" cy="520" r="38" stroke-dasharray="19.9 238.8" stroke-dashoffset="-214.9" opacity="0.25"/></g>
+      <g fill="#2f4a3c" opacity=".22"><rect x="1010" y="28" width="15" height="15" rx="3" opacity="0.34"/><rect x="1028" y="28" width="15" height="15" rx="3" opacity="0.34"/><rect x="1046" y="28" width="15" height="15" rx="3" opacity="0.34"/><rect x="1064" y="28" width="15" height="15" rx="3" opacity="0.08"/><rect x="1082" y="28" width="15" height="15" rx="3" opacity="0.34"/><rect x="1100" y="28" width="15" height="15" rx="3" opacity="0.7"/><rect x="1118" y="28" width="15" height="15" rx="3" opacity="0.34"/><rect x="1136" y="28" width="15" height="15" rx="3" opacity="0.08"/><rect x="1154" y="28" width="15" height="15" rx="3" opacity="0.14"/><rect x="1010" y="46" width="15" height="15" rx="3" opacity="0.08"/><rect x="1028" y="46" width="15" height="15" rx="3" opacity="0.14"/><rect x="1046" y="46" width="15" height="15" rx="3" opacity="0.34"/><rect x="1064" y="46" width="15" height="15" rx="3" opacity="0.14"/><rect x="1082" y="46" width="15" height="15" rx="3" opacity="0.08"/><rect x="1100" y="46" width="15" height="15" rx="3" opacity="0.22"/><rect x="1118" y="46" width="15" height="15" rx="3" opacity="0.5"/><rect x="1136" y="46" width="15" height="15" rx="3" opacity="0.08"/><rect x="1154" y="46" width="15" height="15" rx="3" opacity="0.08"/><rect x="1010" y="64" width="15" height="15" rx="3" opacity="0.08"/><rect x="1028" y="64" width="15" height="15" rx="3" opacity="0.5"/><rect x="1046" y="64" width="15" height="15" rx="3" opacity="0.14"/><rect x="1064" y="64" width="15" height="15" rx="3" opacity="0.5"/><rect x="1082" y="64" width="15" height="15" rx="3" opacity="0.08"/><rect x="1100" y="64" width="15" height="15" rx="3" opacity="0.22"/><rect x="1118" y="64" width="15" height="15" rx="3" opacity="0.5"/><rect x="1136" y="64" width="15" height="15" rx="3" opacity="0.08"/><rect x="1154" y="64" width="15" height="15" rx="3" opacity="0.08"/></g>
+      <g fill="none" stroke="#2f4a3c" stroke-width="1.4" opacity=".1"><path d="M293 640 L290 655 L269 662 L250 661 L231 662 L210 655 L207 640 L218 628 L231 618 L250 613 L269 618 L282 628Z" stroke-linejoin="round"/><path d="M338 640 L326 668 L285 680 L250 684 L207 688 L168 671 L170 640 L190 617 L211 596 L250 585 L289 596 L316 615Z" stroke-linejoin="round"/><path d="M386 640 L361 681 L303 699 L250 713 L178 720 L126 686 L136 640 L157 606 L186 569 L250 553 L311 572 L356 601Z" stroke-linejoin="round"/><path d="M430 640 L394 693 L324 722 L250 749 L150 750 L94 697 L108 640 L119 592 L157 537 L250 522 L331 551 L393 588Z" stroke-linejoin="round"/></g>
+      <text x="1180" y="440" font-family="Georgia,'Times New Roman',serif" font-size="92" fill="#2f4a3c" opacity=".055">&#931;</text>
+      <text x="640" y="650" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="54" fill="#2f4a3c" opacity=".07">{ }</text>
+    </svg>
+    <div class="wrap hero">
+    <div class="visual">
+      <figure class="portrait">
+      <!-- Put the photo at assets/photo.jpg (ratio about 4:5, at least 720 px wide) -->
+      <img src="assets/photo.jpg" alt="Portrait of Azzahra Amara" width="720" height="900" onerror="this.style.display='none'">
+    </figure>
+    </div>
+    <div class="intro">
+      <p class="hello">Hello, I am</p>
+      <h1>Azzahra Amara</h1>
+      <p class="role">Data &amp; AI Professional</p>
+      <p class="summary">Data professional with experience in data science and analytics, including LLM-based automation (RAG), statistical modeling, forecasting, and data analysis to support data-driven decisions. Experienced with Python, SQL, Excel, R, Looker Studio, and Tableau.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">View projects</a>
+        <ul>
+          <li><a class="link" href="https://github.com/AzzahraAmara" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a class="link" href="https://linkedin.com/in/azzahra-amara-347b38357" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a class="link" href="mailto:azzahraamara828@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <section class="section band" id="focus">
+    <div class="wrap">
+      <div class="head"><p class="eyebrow">What I work on</p><h2 class="title">Focus areas</h2></div>
+      <ul class="focus">
+        <li><h3>Data Scientist</h3><p>Statistical analysis for decision-making, forecasting, automation, and model evaluation.</p><p class="with">Python · R Studio · Time series forecasting</p></li>
+        <li><h3>AI</h3><p>LLM-based automation with RAG that runs and improves automated responses to make work more efficient.</p><p class="with">LLM · RAG · Automation</p></li>
+        <li><h3>Data Analyst</h3><p>Data analysis and dashboards for business reporting, as a basis for decision-making.</p><p class="with">SQL · Excel · Google Sheets · Looker Studio · Tableau</p></li>
+        <li><h3>GIS</h3><p>Spatial data digitization, satellite-based field monitoring, and station mapping for forestry, agribusiness, and air quality.</p><p class="with">ArcGIS · Google Earth Engine · Shapefiles</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="head head-row">
+        <div><p class="eyebrow">Selected work</p><h2 class="title">Projects</h2></div>
+        <div class="arrows"><button class="arrow" type="button" id="proj-prev" aria-label="Previous projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow" type="button" id="proj-next" aria-label="Next projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+      
+      <ul class="cards projects" id="proj-track" tabindex="0" aria-label="Projects, scroll sideways">
+        <li><button class="project" type="button" data-project="autoreply">
+          <img src="assets/autoreply-flow.png" alt="Workflow diagram of the auto-reply engine" width="1000" height="750" style="object-position:top">
+          <span class="meta">2026</span>
+          <h3>AutoReply Multi Brand Engine</h3>
+          <p>A configurable engine that classifies Instagram comments and replies with brand-specific prompts and retrieval-augmented generation (RAG). Complaints and questions it cannot answer are routed to separate handling.</p>
+          <p class="stack">Python · Gemini · RAG</p>
+          <span class="open">View details</span>
+        </button></li>
+        <li><button class="project" type="button" data-project="campaign">
+          <img src="assets/campaign-flow.png" alt="Workflow diagram of the campaign queue pipeline" width="1000" height="750" style="object-position:top">
+          <span class="meta">2026</span>
+          <h3>Auto Campaign Push</h3>
+          <p>A pipeline that reads eligible campaign records from BigQuery, validates and deduplicates them, and writes queue rows to SQL Server for a WhatsApp blasting system. Each brand has its own query and campaign rules.</p>
+          <p class="stack">Python · BigQuery · SQL Server</p>
+          <span class="open">View details</span>
+        </button></li>
+        <li><button class="project" type="button" data-project="kpi">
+          <img src="assets/forecast-workflow.png" alt="Workflow diagram: historical KPI data, four forecasting methods, upload and validation" width="1200" height="900" style="object-position:top">
+          <span class="meta">2026</span>
+          <h3>Forecast BE KPI</h3>
+          <p>Forecasts four monthly business KPIs (retention, customer value, linkage, and new and loyal customers) from historical data, then validates and uploads the results to BigQuery.</p>
+          <p class="stack">Python · Jupyter · BigQuery</p>
+          <span class="open">View details</span>
+        </button></li>
+        <li><button class="project" type="button" data-project="arkl">
+          <img src="assets/arkl-flow.png" alt="Method diagram of the PM2.5 environmental health risk analysis" width="1200" height="1060" style="object-position:top">
+          <span class="meta">Team project at IPB · 2024</span>
+          <h3>PM2.5 Environmental Health Risk Analysis</h3>
+          <p>A health risk assessment (ARKL) of PM2.5 exposure for residents of five Jakarta regions, with spatial risk maps and a web-based ARKL calculator.</p>
+          <p class="stack">ArcGIS · Excel · Vercel</p>
+          <span class="open">View details</span>
+        </button></li>
+        <li><button class="project" type="button" data-project="thesis">
+          <img src="assets/thesis-flow.png" alt="Method diagram of the thesis: air quality and meteorological data, STL decomposition, and CCF analysis" width="1200" height="900" style="object-position:top">
+          <span class="meta">Undergraduate thesis · 2025</span>
+          <h3>Long-term Analysis of the Interaction of Meteorological Factors with SO2 and CO in Jakarta Using STL and CCF Methods (Case Study: 2014–2024)</h3>
+          <p>A long-term study of how meteorological factors interact with SO2 and CO concentrations in Jakarta between 2014 and 2024, using STL decomposition and cross-correlation (CCF).</p>
+          <p class="stack">Python · STL · CCF</p>
+          <span class="open">View details</span>
+        </button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section band" id="experience">
+    <div class="wrap">
+      <div class="head"><p class="eyebrow">Career</p><h2 class="title">Professional experience</h2></div>
+      <ul class="cards">
+        <li class="card current">
+          <div class="card-top"><p class="when">Mar 2026 – Present</p><img class="logo" src="assets/logo-cakra.png" alt="" width="48" height="48" loading="lazy"></div>
+          <h3>Data Scientist</h3>
+          <p class="org">PT Cakra Radha Mustika · Jakarta</p>
+          <ul>
+            <li>Monitoring, maintaining, and continuously improving Instagram auto reply bot projects across 10 product brands, leveraging LLM-based Retrieval Augmented Generation (RAG), while serving as the main PIC for project operations and implementation.</li>
+            <li>Designing and determining data logic to identify potential fraudulent members within the company's loyalty application, supporting fraud detection and data-driven decision making.</li>
+            <li>Forecasting monthly BE KPI and conducting data analysis to support business performance monitoring and planning.</li>
+            <li>Handling data and analytical requests from various departments through the company's ticketing system, translating business requirements into actionable insights and reports.</li>
+            <li>Building and maintaining an automated WhatsApp campaign push pipeline for 2 active brands, extracting eligible records from BigQuery, applying transformation and validation in Python, and loading them into a SQL Server campaign queue integrated with the WhatsApp blasting system, with scheduled runs.</li>
+          </ul>
+          <p class="card-with"><span>Tools &amp; skills</span>Python · SQL · BigQuery · SQL Server · LLM · RAG · ETL · KPI forecasting · Fraud detection logic</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><p class="when">Dec 2025 – Feb 2026</p><img class="logo" src="assets/logo-bsi.png" alt="" width="48" height="48" loading="lazy"></div>
+          <h3>Data Analyst Intern</h3>
+          <p class="org">PT Bank Syariah Indonesia Tbk · Jakarta</p>
+          <ul>
+            <li>Conducted periodic monitoring and analysis of SME and Micro staging data across all BSI regions using SQL queries via HUE, supporting performance tracking and risk evaluation.</li>
+            <li>Developed and regularly updated interactive dashboards to visualize SME and Micro financing and insurance data, transforming raw data into actionable insights for managerial and strategic decision making.</li>
+            <li>Analyzed and reported value chain financing performance, identifying patterns, trends, and portfolio behavior to support business evaluation and continuous improvement initiatives.</li>
+          </ul>
+          <p class="card-with"><span>Tools &amp; skills</span>SQL (HUE) · Dashboard development · Data analysis · Reporting</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><p class="when">Oct 2025 – Jan 2026</p><img class="logo" src="assets/logo-ppks.png" alt="" width="48" height="48" loading="lazy"></div>
+          <h3>Freelance Data Scientist</h3>
+          <p class="org">Pusat Penelitian Kelapa Sawit · Medan · Remote</p>
+          <ul>
+            <li>Processed and validated AWS observational datasets with 3 open source weather outputs using statistical metrics and model comparison techniques.</li>
+            <li>Performed short-term weather forecasting using ensemble and MOS methods, followed by analytical evaluation to assess performance, uncertainty, and error patterns.</li>
+            <li>Developed automated workflows for preprocessing, visualization, and reporting using Python, enabling reproducible analysis and scientifically traceable results for the Nusaklim PPKS weather monitoring system.</li>
+          </ul>
+          <p class="card-with"><span>Tools &amp; skills</span>Python · Statistical metrics · Ensemble &amp; MOS forecasting · Model evaluation · Workflow automation</p>
+        </li>
+      </ul>
+      <details class="more">
+        <summary><span class="moretxt">Show earlier experience</span><span class="less">Show less</span></summary>
+        <ul class="cards">
+          <li class="card">
+            <div class="card-top"><p class="when">Sep 2025 – Dec 2025</p><img class="logo" src="assets/logo-matalangit.png" alt="" width="48" height="48" loading="lazy"></div>
+          <h3>Data and GIS Officer (Remote)</h3>
+            <p class="org">Mata Langit Solusindo · Lampung</p>
+            <ul>
+            <li>Monitored and analyzed satellite-based spatial data of 500 ha of sugarcane fields from multiple farmer groups of a sugar company using GIS tools in East Java.</li>
+            <li>Performed ongoing monitoring of land conditions, crop growth, and soil health datasets to evaluate fund utilization and ensure alignment with project plans.</li>
+            <li>Created Pre-Loan and Post-Loan Assessment reports to partner sugar companies as part of land health and crop development monitoring using Microsoft Tools to support agribusiness decision making.</li>
+          </ul>
+          <p class="card-with"><span>Tools &amp; skills</span>GIS tools · Satellite-based spatial data · Microsoft Tools · Monitoring &amp; reporting</p>
+          </li>
+          <li class="card">
+            <div class="card-top"><p class="when">Feb 2025 – Apr 2025</p><img class="logo" src="assets/logo-fwi.png" alt="" width="48" height="48" loading="lazy"></div>
+          <h3>Freelance GIS Analyst</h3>
+            <p class="org">Forest Watch Indonesia · Bogor</p>
+            <ul>
+            <li>Conducted spatial data digitization for forest land use directive maps across 25+ provinces in Indonesia, ensuring alignment with KLHK official documents.</li>
+            <li>Collected and digitized field concession boundaries from shapefiles and legal documents of approximately 30+ palm oil companies to improve transparency in licensing boundary accuracy and documentation completeness.</li>
+            <li>Prepared weekly and monthly progress reports to summarize findings and communicate challenges with supervisors.</li>
+          </ul>
+          <p class="card-with"><span>Tools &amp; skills</span>GIS · Shapefiles · Spatial data digitization · Progress reporting</p>
+          </li>
+          <li class="card">
+            <div class="card-top"><p class="when">Sep 2024 – Nov 2024</p><img class="logo" src="assets/logo-dlh.png" alt="" width="48" height="48" loading="lazy"></div>
+          <h3>Data Analyst Intern</h3>
+            <p class="org">Dinas Lingkungan Hidup DKI Jakarta</p>
+            <ul>
+            <li>Conducted hourly monitoring of air quality for 7 pollutant parameters and compiled daily Air Quality Index (AQI) reports with high attention to accuracy and consistency to support government policy evaluation.</li>
+            <li>Created maps of the distribution of air quality monitoring stations, which were adopted as a reference for planning new monitoring stations on the borders of all DKI Jakarta, using ArcGIS to support planning and governance decisions.</li>
+            <li>Examined the long-term trends and fluctuation patterns of SO2 and CO concentrations and analyzed the strength of their relationship with meteorology using Python for analytical insight and performance evaluation.</li>
+            <li>Presented reports to supervisors, combining technical analysis with actionable insights for air quality management.</li>
+          </ul>
+          <p class="card-with"><span>Tools &amp; skills</span>ArcGIS · Python · Air quality analysis · Reporting</p>
+          </li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap edu">
+      <figure class="grad"><img src="assets/graduation.jpg" alt="Graduation portrait of Azzahra Amara at IPB University" width="800" height="1000" loading="lazy"></figure>
+      <div class="edu-text">
+        <p class="eyebrow">Education</p>
+        <div class="edu-head"><img class="logo" src="assets/logo-ipb.png" alt="" width="48" height="48"><h3>IPB University</h3></div>
+        <p>B.Sc. in Applied Meteorology</p>
+        <p>Bogor, Indonesia · GPA 3.43/4.00</p>
+        <p class="yr">2021 – 2025</p>
+        <div class="thesis-box">
+          <p class="thesis-label">Undergraduate thesis</p>
+          <p class="thesis">Long-term Analysis of the Interaction of Meteorological Factors with SO2 and CO in Jakarta Using STL and CCF Methods (Case Study: 2014–2024)</p>
+          <a class="pill thesis-link" href="http://repository.ipb.ac.id/handle/123456789/165049" target="_blank" rel="noopener noreferrer">View thesis</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap study-wrap">
+      <div class="study-card">
+        <div class="edu-head"><img class="logo" src="assets/logo-revou.png" alt="" width="48" height="48" loading="lazy"><div><p class="thesis-label">Certified independent study</p><h3>RevoU Tech Academy</h3></div></div>
+        <p class="study-title">Independent Study Participant – Data Analytics (MSIB Batch 6)</p>
+        <p class="study-by">Jan 2024 – Jul 2024 · Jakarta, Indonesia · Remote</p>
+        <p class="study-note">Participated in the Studi Independen Bersertifikat (Certified Independent Study) program organized by the Ministry of Education, Culture, Research, and Technology (Kampus Merdeka – MSIB Batch 6). Enrolled in RevoU Tech Academy: Learn Data Analytics &amp; Software Development with AI, and graduated with a final grade of A (92/100). 900 hours across lectures, self-study, assignments, group discussions, mentoring, and project development.</p>
+        <p class="study-sub">Key experiences and responsibilities</p>
+        <ul class="study-list">
+          <li>Performed data cleaning and processing using SQL in real-world business case scenarios</li>
+          <li>Designed and delivered data visualizations and insights using AI-powered tools to support decision-making</li>
+          <li>Learned to build responsive web pages and integrate datasets using HTML, CSS, and JavaScript</li>
+          <li>Learned software engineering principles through front-end application projects</li>
+          <li>Collaborated in a team to complete a capstone project, supported by mentoring sessions from industry experts</li>
+          <li>Prepared professional career assets, including portfolios and resumes, and improved soft skills aligned with tech industry standards</li>
+        </ul>
+        <div class="study-docs">
+          <a class="pill" href="assets/docs/revou-capstone-project.pdf" target="_blank" rel="noopener noreferrer">Capstone project</a>
+          <a class="pill" href="assets/docs/revou-certificate-of-achievements.pdf" target="_blank" rel="noopener noreferrer">Certificate of achievements</a>
+          <a class="pill" href="assets/docs/msib-participation-certificate.pdf" target="_blank" rel="noopener noreferrer">Participation certificate</a>
+          <a class="pill" href="assets/docs/revou-team-award-certificate.pdf" target="_blank" rel="noopener noreferrer">Team award certificate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="certificates">
+    <div class="wrap">
+      <div class="head"><p class="eyebrow">Learning</p><h2 class="title">Certificates</h2></div>
+      <ul class="certs">
+        <li data-cert="excel"><div><div class="name">Basic Excel Formula Mastery</div><div class="by">JobStreet Career Hub</div></div><span class="date">Sep 2025</span><a class="pill" href="#" target="_blank" rel="noopener noreferrer" hidden>View certificate</a></li>
+        <li data-cert="revou"><div><div class="name">Learn Data Analytics &amp; Software Development With AI</div><div class="by">RevoU Tech Academy</div></div><span class="date">Jan – Jul 2024</span><a class="pill" href="#" target="_blank" rel="noopener noreferrer" hidden>View certificate</a></li>
+        <li data-cert="habits"><div><div class="name">The 7 Habits of Highly Effective College Student</div><div class="by">Learning Journey, Franklin Covey</div></div><span class="date">Aug 2021</span><a class="pill" href="#" target="_blank" rel="noopener noreferrer" hidden>View certificate</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <a class="big" href="mailto:azzahraamara828@gmail.com">azzahraamara828@gmail.com</a>
+      <ul>
+        <li><a href="https://linkedin.com/in/azzahra-amara-347b38357" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/AzzahraAmara" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li>Jakarta, Indonesia</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  <p>© 2026 Azzahra Amara · Data &amp; AI Professional</p>
+  <a href="#home">Back to top</a>
+</footer>
+<dialog id="project-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <div class="dlg-top">
+      <div><p class="meta" id="dlg-meta" data-dyn></p><h2 id="dlg-title" data-dyn></h2></div>
+      <button class="dlg-close" type="button" id="dlg-close">Close</button>
+    </div>
+    <img id="dlg-img" src="" alt="" width="1200" height="900">
+    <section><h3>Description</h3><p id="dlg-desc" data-dyn></p></section>
+    <section><h3>Objective</h3><p id="dlg-obj" data-dyn></p></section>
+    <section id="dlg-results-wrap" hidden><h3>Results</h3><ul class="results" id="dlg-results" data-dyn></ul></section>
+    <section id="dlg-tools-wrap"><h3>Tools</h3><ul class="tags" id="dlg-tools" data-dyn></ul></section>
+    <section id="dlg-skills-wrap"><h3>Skills</h3><ul class="tags" id="dlg-skills" data-dyn></ul></section>
+    <a class="btn" id="dlg-repo" href="#" target="_blank" rel="noopener noreferrer" hidden>View code on GitHub</a>
+  </div>
+</dialog>
+<dialog id="lightbox"><img id="lb-img" src="" alt=""><button class="dlg-close" type="button" id="lb-close">Close</button></dialog>
+<script>
+// Edit the project details here. `full: true` shows the whole image in the detail window instead of a 4:3 crop.
+const PROJECTS = {
+  "kpi": {
+    "title": "Forecast BE KPI",
+    "meta": "2026",
+    "img": "assets/forecast-workflow.png",
+    "full": true,
+    "dark": true,
+    "desc": "A process that retrieves the monthly history of four KPIs, forecasts each through year-end with metric-specific logic tailored to the company's and business's needs, and reconciles the new and loyal customer forecasts across the product and channel hierarchy.",
+    "objective": "Produce consistent monthly KPI forecasts whose totals match across the hierarchy and make sense from the business side.",
+    "tools": [
+      "Python",
+      "Jupyter Notebook",
+      "BigQuery",
+      "SQL Server",
+      "Excel"
+    ],
+    "skills": ["KPI forecasting", "Hierarchical reconciliation", "Data validation", "SQL", "Time series forecasting", "Business data analysis", "Data preparation"],
+    "repo": "https://github.com/AzzahraAmara/forecast-kpi-be-2026"
+  },
+  "autoreply": {
+    "title": "AutoReply Multi Brand Engine",
+    "meta": "2026",
+    "img": "assets/autoreply-flow.png",
+    "full": true,
+    "tall": true,
+    "results": [
+      ["assets/autoreply-result-cta.jpg", "Replies to giveaway entries"],
+      ["assets/autoreply-result-genz.jpg", "Casual replies in the reaction mode"],
+      ["assets/autoreply-result-fallback.jpg", "A product question and a friendly reply"]
+    ],
+    "desc": "A service that receives Instagram comments through a webhook, with a scheduled Graph API check for comments that were missed or detected as spam on the webhook path. Each comment is classified into one of three categories: complaint, not complaint, or can't answer. Complaints are routed straight to a DM template or passed on to the relevant team. Not-complaint comments are answered from the knowledge base of each product and brand. Comments that are not covered by the knowledge base go to a fallback path. Replies are built from the comment, caption, conversation history, and knowledge retrieved with RAG, using per-brand prompts and confidence levels to avoid unsupported product claims.",
+    "objective": "Reply to comments for several brands, each in its own voice, in real time and quickly on Instagram.",
+    "tools": ["Python", "Gemini", "Instagram Graph API", "PostgreSQL", "BigQuery", "Docker", "Gunicorn", "Jenkins", "Google Cloud Run", "Git"],
+    "skills": ["Large Language Models (LLM)", "Retrieval-augmented generation (RAG)", "API integration", "Automation", "Prompt engineering"],
+    "repo": "https://github.com/AzzahraAmara/autoreply-multibrand-engine"
+  },
+  "campaign": {
+    "title": "Auto Campaign Push",
+    "meta": "2026",
+    "img": "assets/campaign-flow.png",
+    "full": true,
+    "tall": true,
+    "results": [
+      ["assets/campaign-result-1.jpg", "Campaign result 1"],
+      ["assets/campaign-result-2.jpg", "Campaign result 2"]
+    ],
+    "desc": "A Python ETL that reads eligible data from BigQuery, filters, validates, and removes duplicates, determines the campaign and message template by segment or product, then inserts rows into the campaign queue in SQL Server. The connected blasting system handles delivery and status updates. It runs on a schedule through Gitea Actions and in Docker, with a rollback mode for safe testing.",
+    "objective": "Prepare WhatsApp campaign queues automatically and consistently across brands, with checks and a safe test mode before anything is written.",
+    "tools": ["Python", "BigQuery", "SQL Server", "Docker", "Gitea Actions", "Google Sheets"],
+    "skills": ["ETL pipelines", "Data validation", "Automation", "SQL", "Data cleaning"],
+    "repo": "https://github.com/AzzahraAmara/automation-campaign-push"
+  },
+  "arkl": {
+    "title": "PM2.5 Environmental Health Risk Analysis",
+    "meta": "Team project at IPB · 2024",
+    "img": "assets/arkl-flow.png",
+    "full": true,
+    "tall": true,
+    "results": [
+      ["assets/arkl-poster.jpg", "Poster of the findings"],
+      ["assets/arkl-calculator.jpg", "ARKL calculator web page"],
+      ["assets/arkl-booklet-1.jpg", "Pocket booklet, outside: what ARKL is and why it matters"],
+      ["assets/arkl-booklet-2.jpg", "Pocket booklet, inside: results and what we can do"]
+    ],
+    "desc": "An Environmental Health Risk Assessment (ARKL) of PM2.5 exposure for residents across five regions of Jakarta in 2024. The team calculated non-carcinogenic risk (RQ) from PM2.5 concentrations and inhalation exposure parameters, mapped the risk for each region in ArcGIS, and built a web-based ARKL calculator.",
+    "objective": "Evaluate the health risk of PM2.5 exposure for Jakarta residents and communicate it through maps, a poster, and a calculator.",
+    "tools": ["ArcGIS", "Excel", "Vercel", "Canva"],
+    "skills": ["Health risk assessment (ARKL)", "Spatial analysis", "Seasonal analysis", "Web deployment"],
+    "repo": "https://kalkulator-arkl.vercel.app/",
+    "repoLabel": "Open the ARKL calculator"
+  },
+  "thesis": {
+    "title": "Long-term Analysis of the Interaction of Meteorological Factors with SO2 and CO in Jakarta Using STL and CCF Methods (Case Study: 2014–2024)",
+    "meta": "Undergraduate thesis · 2025",
+    "img": "assets/thesis-flow.png",
+    "full": true,
+    "dark": true,
+    "results": [
+      ["assets/thesis-stl-so2.jpg", "STL decomposition of SO2 at the five stations (one of several outputs)"],
+      ["assets/thesis-ccf-radiation.jpg", "Cross-correlation of SO2 and CO with solar radiation, 2014–2024 (one of several outputs)"],
+      ["assets/thesis-polarplot-so2-2024.png", "SO2 polar plot, 2024 (one of several outputs)"]
+    ],
+    "desc": "A long-term study of SO2 and CO concentrations in Jakarta from 2014 to 2024 and how they interact with meteorological factors. STL decomposition separates trend, seasonal, and residual components, and the cross-correlation function (CCF) measures the lagged relationship between air quality and weather.",
+    "objective": "Understand how strongly meteorological factors relate to SO2 and CO concentrations in Jakarta over an eleven-year period.",
+    "tools": ["Python", "R", "Excel"],
+    "skills": ["Time series analysis", "STL decomposition", "Cross-correlation (CCF)", "Environmental data analysis", "Data cleaning", "Data preparation", "Statistical analysis", "Data visualization"],
+    "repo": "https://github.com/AzzahraAmara/analysis-of-interaction-meteorology-factor-with-so2-and-co-using-stl-and-ccf-method"
+  }
+};
+(function () {
+  document.getElementById("lb-close").addEventListener("click", function () { document.getElementById("lightbox").close(); });
+  document.getElementById("lightbox").addEventListener("click", function (e) { if (e.target === this) this.close(); });
+  var dlg = document.getElementById("project-dialog");
+  var $ = function (id) { return document.getElementById(id); };
+  var T = function (x) { return window.tr ? window.tr(x) : x; };
+  var cur = null;
+  function fill(listId, wrapId, items) {
+    var ul = $(listId); ul.textContent = "";
+    items.forEach(function (t) { var li = document.createElement("li"); li.textContent = T(t); ul.appendChild(li); });
+    $(wrapId).hidden = !items.length;
+  }
+  function render(key) {
+    var p = PROJECTS[key]; if (!p) return false;
+    cur = key;
+    $("dlg-title").textContent = T(p.title); $("dlg-meta").textContent = T(p.meta);
+    $("dlg-img").src = p.img; $("dlg-img").alt = T(p.title); $("dlg-img").classList.toggle("full", !!p.full); $("dlg-img").classList.toggle("dark", !!p.dark); $("dlg-img").classList.toggle("tall", !!p.tall);
+    var rl = $("dlg-results"); rl.textContent = "";
+    (p.results || []).forEach(function (r) {
+      var li = document.createElement("li"), b = document.createElement("button"), im = document.createElement("img"), sp = document.createElement("span");
+      b.type = "button"; im.src = r[0]; im.alt = T(r[1]); im.loading = "lazy"; sp.textContent = T(r[1]);
+      b.appendChild(im); b.appendChild(sp); b.addEventListener("click", function () { var lb = $("lightbox"); var li = $("lb-img"); li.onload = function () { lb.classList.toggle("long", li.naturalHeight / li.naturalWidth > 1.6); }; li.src = r[0]; li.alt = T(r[1]); lb.showModal ? lb.showModal() : lb.setAttribute("open", ""); });
+      li.appendChild(b); rl.appendChild(li);
+    });
+    $("dlg-results-wrap").hidden = !(p.results && p.results.length);
+    $("dlg-desc").textContent = T(p.desc); $("dlg-obj").textContent = T(p.objective);
+    fill("dlg-tools", "dlg-tools-wrap", p.tools); fill("dlg-skills", "dlg-skills-wrap", p.skills);
+    var a = $("dlg-repo"); a.hidden = !p.repo; if (p.repo) { a.href = p.repo; a.textContent = T(p.repoLabel || "View code on GitHub"); }
+    return true;
+  }
+  function open(key) {
+    if (!render(key)) return;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  }
+  window.refreshDialog = function () { if (dlg.open && cur) render(cur); };
+  document.querySelectorAll("[data-project]").forEach(function (b) {
+    b.addEventListener("click", function () { open(b.getAttribute("data-project")); });
+  });
+  $("dlg-close").addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+})();
+</script>
+<script>
+// Certificate links: paste the URL of each certificate. The button appears once a link is set.
+var CERT_LINKS = { excel: "assets/docs/excel-certificate.pdf", revou: "assets/docs/revou-certificate-of-achievements.pdf", habits: "assets/docs/seven-habits-certificate.pdf" };
+Object.keys(CERT_LINKS).forEach(function (k) {
+  var li = document.querySelector('[data-cert="' + k + '"]'); if (!li) return;
+  var a = li.querySelector(".pill"); if (CERT_LINKS[k]) { a.href = CERT_LINKS[k]; a.hidden = false; }
+});
+// Sideways scrolling for the project list.
+(function () {
+  var track = document.getElementById("proj-track"), prev = document.getElementById("proj-prev"), next = document.getElementById("proj-next");
+  if (!track) return;
+  function step() { var li = track.querySelector("li"); return li ? li.offsetWidth + 24 : 400; }
+  function update() {
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+  }
+  prev.addEventListener("click", function () { track.scrollBy({ left: -step(), behavior: "smooth" }); });
+  next.addEventListener("click", function () { track.scrollBy({ left: step(), behavior: "smooth" }); });
+  track.addEventListener("scroll", update, { passive: true });
+  track.addEventListener("keydown", function (e) {
+    if (e.target !== track) return;
+    if (e.key === "ArrowRight") { e.preventDefault(); next.click(); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); prev.click(); }
+  });
+  window.addEventListener("resize", update); update();
+})();
+// Highlight the current section in the navigation.
+(function () {
+  var links = {}, ids = [];
+  document.querySelectorAll(".nav a").forEach(function (a) { var k = a.getAttribute("href").slice(1); links[k] = a; ids.push(k); });
+  var current = null, ticking = false;
+  function pick() {
+    ticking = false;
+    var line = window.innerHeight * 0.5, active = ids[0];
+    ids.forEach(function (k) {
+      var el = document.getElementById(k);
+      if (el && el.getBoundingClientRect().top <= line) active = k;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = ids[ids.length - 1];
+    if (active === current) return;
+    current = active;
+    Object.keys(links).forEach(function (k) { links[k].removeAttribute("aria-current"); });
+    var a = links[active];
+    a.setAttribute("aria-current", "true");
+    var nav = a.parentElement;
+    if (nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: "smooth" });
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(pick); } }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  pick();
+})();
+</script>
+<script>
+// Indonesian translation. Edit the right-hand text to change wording.
+var ID = {
+ "Results": "Hasil",
+ "Replies to giveaway entries": "Balasan untuk peserta giveaway",
+ "Casual replies in the reaction mode": "Balasan santai pada mode reaksi",
+ "A product question and a friendly reply": "Pertanyaan produk dan balasan yang ramah",
+ "Campaign result 1": "Hasil kampanye 1",
+ "Campaign result 2": "Hasil kampanye 2",
+ "@Workflow diagram of the auto-reply engine": "@Diagram alur mesin balasan otomatis",
+ "@Workflow diagram of the campaign queue pipeline": "@Diagram alur pipeline antrean kampanye",
+ "Forecasts four monthly business KPIs (retention, customer value, linkage, and new and loyal customers) from historical data, then validates and uploads the results to BigQuery.": "Memprakirakan empat KPI bisnis bulanan (retensi, nilai pelanggan, linkage, serta pelanggan baru dan loyal) dari data historis, lalu memvalidasi dan mengunggah hasilnya ke BigQuery. Salinan ini dianonimkan dan memakai output sintetis.",
+ "A configurable engine that classifies Instagram comments and replies with brand-specific prompts and retrieval-augmented generation (RAG). Complaints and questions it cannot answer are routed to separate handling.": "Mesin yang dapat dikonfigurasi untuk mengklasifikasi komentar Instagram dan membalasnya dengan prompt khusus tiap brand serta retrieval-augmented generation (RAG). Keluhan dan pertanyaan yang tidak bisa dijawab dialihkan ke penanganan terpisah.",
+ "A pipeline that reads eligible campaign records from BigQuery, validates and deduplicates them, and writes queue rows to SQL Server for a WhatsApp blasting system. Each brand has its own query and campaign rules.": "Pipeline yang membaca data kampanye yang memenuhi syarat dari BigQuery, memvalidasi dan menghapus duplikasinya, lalu menulis baris antrean ke SQL Server untuk sistem WhatsApp blasting. Tiap brand punya query dan aturan kampanye sendiri.",
+ "Python · Jupyter · BigQuery": "Python · Jupyter · BigQuery",
+ "Hierarchical reconciliation": "Rekonsiliasi hierarki",
+ "Retrieval-augmented generation (RAG)": "Retrieval-augmented generation (RAG)",
+ "API integration": "Integrasi API",
+ "Prepare WhatsApp campaign queues automatically and consistently across brands, with checks and a safe test mode before anything is written.": "Menyiapkan antrean kampanye WhatsApp secara otomatis dan konsisten di beberapa brand, dengan pengecekan dan mode uji yang aman sebelum data ditulis.",
+ "ETL pipelines": "Pipeline ETL",
+ "@Workflow diagram: historical KPI data, four forecasting methods, upload and validation": "@Diagram alur: data KPI historis, empat metode forecasting, unggah dan validasi",
+ "@Diagram of a comment classified and routed to complaint handling, a RAG answer, or a fallback": "@Diagram komentar yang diklasifikasi lalu diarahkan ke penanganan keluhan, jawaban RAG, atau fallback",
+ "@Diagram of a pipeline from BigQuery through a Python ETL to a SQL Server queue and WhatsApp blasting": "@Diagram pipeline dari BigQuery melalui ETL Python ke antrean SQL Server dan WhatsApp blasting",
+ "Skip to content": "Lewati ke konten",
+ "Home": "Beranda",
+ "Focus": "Fokus",
+ "Experience": "Pengalaman",
+ "Projects": "Proyek",
+ "Education": "Pendidikan",
+ "Certificates": "Sertifikat",
+ "Contact": "Kontak",
+ "Hello, I am": "Halo, saya",
+ "Data professional with experience in data science and analytics, including LLM-based automation (RAG), statistical modeling, forecasting, and data analysis to support data-driven decisions. Experienced with Python, SQL, Excel, R, Looker Studio, and Tableau.": "Profesional data dengan pengalaman di bidang data science dan analitik, seperti otomasi berbasis LLM (RAG), pemodelan statistik, forecasting, dan analisis data untuk mendukung keputusan berbasis data. Berpengalaman menggunakan Python, SQL, Excel, R, Looker Studio, dan Tableau.",
+ "View projects": "Lihat proyek",
+ "Email": "Email",
+ "Currently": "Saat ini",
+ "B.Sc. Applied Meteorology, IPB University": "S.Si. (B.Sc.) Meteorologi Terapan, IPB University",
+ "Based in": "Berdomisili di",
+ "What I work on": "Bidang yang saya tekuni",
+ "Focus areas": "Area fokus",
+ "Data analysis and dashboards for business reporting, as a basis for decision-making.": "Analisis data dan dasbor untuk pelaporan bisnis sebagai dasar pengambilan keputusan.",
+ "Statistical analysis for decision-making, forecasting, automation, and model evaluation.": "Analisis statistik untuk pengambilan keputusan, forecasting, otomasi, hingga evaluasi model.",
+ "Python · R Studio · Time series forecasting": "Python · R Studio · Forecasting time series",
+ "LLM-based automation with RAG that runs and improves automated responses to make work more efficient.": "Otomasi berbasis LLM dengan RAG yang menjalankan dan meningkatkan respons otomatis demi efisiensi kerja.",
+ "Spatial data digitization, satellite-based field monitoring, and station mapping for forestry, agribusiness, and air quality.": "Digitalisasi data spasial, pemantauan lahan berbasis satelit, dan pemetaan stasiun untuk kehutanan, agribisnis, dan kualitas udara.",
+ "Career": "Karier",
+ "Professional experience": "Pengalaman profesional",
+ "Mar 2026 – Present": "Mar 2026 – Sekarang",
+ "Dec 2025 – Feb 2026": "Des 2025 – Feb 2026",
+ "Oct 2025 – Jan 2026": "Okt 2025 – Jan 2026",
+ "Sep 2025 – Dec 2025": "Sep 2025 – Des 2025",
+ "Certified independent study": "Studi independen bersertifikat",
+ "Capstone project": "Proyek akhir",
+ "Certificate of achievements": "Sertifikat prestasi",
+ "Participation certificate": "Sertifikat kepesertaan",
+ "Independent Study Participant – Data Analytics (MSIB Batch 6)": "Peserta Studi Independen – Data Analytics (MSIB Angkatan 6)",
+ "Jan 2024 – Jul 2024 · Jakarta, Indonesia · Remote": "Jan 2024 – Jul 2024 · Jakarta, Indonesia · Jarak jauh",
+ "Participated in the Studi Independen Bersertifikat (Certified Independent Study) program organized by the Ministry of Education, Culture, Research, and Technology (Kampus Merdeka – MSIB Batch 6). Enrolled in RevoU Tech Academy: Learn Data Analytics & Software Development with AI, and graduated with a final grade of A (92/100). 900 hours across lectures, self-study, assignments, group discussions, mentoring, and project development.": "Mengikuti program Studi Independen Bersertifikat yang diselenggarakan Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Kampus Merdeka – MSIB Angkatan 6). Terdaftar di RevoU Tech Academy: Learn Data Analytics & Software Development with AI, dan lulus dengan nilai akhir A (92/100). 900 jam yang mencakup kuliah, belajar mandiri, tugas, diskusi kelompok, mentoring, dan pengembangan proyek.",
+ "Key experiences and responsibilities": "Pengalaman dan tanggung jawab utama",
+ "Performed data cleaning and processing using SQL in real-world business case scenarios": "Membersihkan dan mengolah data dengan SQL pada studi kasus bisnis nyata",
+ "Designed and delivered data visualizations and insights using AI-powered tools to support decision-making": "Merancang dan menyajikan visualisasi data serta wawasan dengan alat berbasis AI untuk mendukung pengambilan keputusan",
+ "Learned to build responsive web pages and integrate datasets using HTML, CSS, and JavaScript": "Belajar membuat halaman web responsif dan mengintegrasikan dataset dengan HTML, CSS, dan JavaScript",
+ "Learned software engineering principles through front-end application projects": "Belajar prinsip software engineering melalui proyek aplikasi front-end",
+ "Collaborated in a team to complete a capstone project, supported by mentoring sessions from industry experts": "Berkolaborasi dalam tim menyelesaikan proyek akhir, dengan bimbingan mentor dari praktisi industri",
+ "Prepared professional career assets, including portfolios and resumes, and improved soft skills aligned with tech industry standards": "Menyiapkan aset karier profesional seperti portofolio dan CV, serta meningkatkan soft skill sesuai standar industri teknologi",
+ "View thesis": "Lihat skripsi",
+ "Monitoring, maintaining, and continuously improving Instagram auto reply bot projects across 10 product brands, leveraging LLM-based Retrieval Augmented Generation (RAG), while serving as the main PIC for project operations and implementation.": "Memantau, memelihara, dan terus meningkatkan proyek bot balasan otomatis Instagram untuk 10 brand produk dengan memanfaatkan Retrieval Augmented Generation (RAG) berbasis LLM, sekaligus menjadi PIC utama operasional dan implementasi proyek.",
+ "Designing and determining data logic to identify potential fraudulent members within the company's loyalty application, supporting fraud detection and data-driven decision making.": "Merancang dan menentukan logika data untuk mengidentifikasi member yang berpotensi melakukan fraud pada aplikasi loyalty perusahaan, mendukung deteksi fraud dan pengambilan keputusan berbasis data.",
+ "Forecasting monthly BE KPI and conducting data analysis to support business performance monitoring and planning.": "Meramalkan KPI BE bulanan dan melakukan analisis data untuk mendukung pemantauan dan perencanaan kinerja bisnis.",
+ "Handling data and analytical requests from various departments through the company's ticketing system, translating business requirements into actionable insights and reports.": "Menangani permintaan data dan analisis dari berbagai departemen melalui sistem tiket perusahaan, menerjemahkan kebutuhan bisnis menjadi wawasan dan laporan yang dapat ditindaklanjuti.",
+ "Building and maintaining an automated WhatsApp campaign push pipeline for 2 active brands, extracting eligible records from BigQuery, applying transformation and validation in Python, and loading them into a SQL Server campaign queue integrated with the WhatsApp blasting system, with scheduled runs.": "Membangun dan memelihara pipeline otomatis campaign push WhatsApp untuk 2 brand aktif, mengambil data yang memenuhi syarat dari BigQuery, melakukan transformasi dan validasi dengan Python, lalu memuatnya ke antrean kampanye SQL Server yang terintegrasi dengan sistem WhatsApp blasting, dengan eksekusi terjadwal.",
+ "Conducted periodic monitoring and analysis of SME and Micro staging data across all BSI regions using SQL queries via HUE, supporting performance tracking and risk evaluation.": "Melakukan pemantauan dan analisis berkala atas data staging UKM dan Mikro di seluruh wilayah BSI dengan query SQL melalui HUE, mendukung pelacakan kinerja dan evaluasi risiko.",
+ "Developed and regularly updated interactive dashboards to visualize SME and Micro financing and insurance data, transforming raw data into actionable insights for managerial and strategic decision making.": "Membangun dan rutin memperbarui dasbor interaktif untuk memvisualisasikan data pembiayaan dan asuransi UKM dan Mikro, mengubah data mentah menjadi wawasan untuk keputusan manajerial dan strategis.",
+ "Analyzed and reported value chain financing performance, identifying patterns, trends, and portfolio behavior to support business evaluation and continuous improvement initiatives.": "Menganalisis dan melaporkan kinerja pembiayaan value chain, mengidentifikasi pola, tren, dan perilaku portofolio untuk mendukung evaluasi bisnis dan inisiatif perbaikan berkelanjutan.",
+ "Processed and validated AWS observational datasets with 3 open source weather outputs using statistical metrics and model comparison techniques.": "Memproses dan memvalidasi data observasi AWS terhadap 3 keluaran cuaca sumber terbuka dengan metrik statistik dan teknik perbandingan model.",
+ "Performed short-term weather forecasting using ensemble and MOS methods, followed by analytical evaluation to assess performance, uncertainty, and error patterns.": "Melakukan prakiraan cuaca jangka pendek dengan metode ensemble dan MOS, dilanjutkan evaluasi analitis untuk menilai kinerja, ketidakpastian, dan pola galat.",
+ "Developed automated workflows for preprocessing, visualization, and reporting using Python, enabling reproducible analysis and scientifically traceable results for the Nusaklim PPKS weather monitoring system.": "Mengembangkan alur kerja otomatis untuk prapemrosesan, visualisasi, dan pelaporan dengan Python, sehingga analisis dapat direproduksi dan hasilnya dapat ditelusuri secara ilmiah untuk sistem pemantauan cuaca Nusaklim PPKS.",
+ "Monitored and analyzed satellite-based spatial data of 500 ha of sugarcane fields from multiple farmer groups of a sugar company using GIS tools in East Java.": "Memantau dan menganalisis data spasial berbasis satelit untuk 500 ha lahan tebu dari beberapa kelompok tani milik perusahaan gula di Jawa Timur dengan alat GIS.",
+ "Performed ongoing monitoring of land conditions, crop growth, and soil health datasets to evaluate fund utilization and ensure alignment with project plans.": "Memantau secara berkelanjutan kondisi lahan, pertumbuhan tanaman, dan data kesehatan tanah untuk mengevaluasi penggunaan dana dan memastikan kesesuaian dengan rencana proyek.",
+ "Created Pre-Loan and Post-Loan Assessment reports to partner sugar companies as part of land health and crop development monitoring using Microsoft Tools to support agribusiness decision making.": "Membuat laporan Pre-Loan dan Post-Loan Assessment untuk perusahaan gula mitra sebagai bagian dari pemantauan kesehatan lahan dan perkembangan tanaman dengan Microsoft Tools, mendukung keputusan agribisnis.",
+ "Conducted spatial data digitization for forest land use directive maps across 25+ provinces in Indonesia, ensuring alignment with KLHK official documents.": "Melakukan digitalisasi data spasial peta arahan pemanfaatan hutan di 25+ provinsi di Indonesia, memastikan kesesuaian dengan dokumen resmi KLHK.",
+ "Collected and digitized field concession boundaries from shapefiles and legal documents of approximately 30+ palm oil companies to improve transparency in licensing boundary accuracy and documentation completeness.": "Mengumpulkan dan mendigitalkan batas konsesi lapangan dari shapefile dan dokumen hukum sekitar 30+ perusahaan kelapa sawit untuk meningkatkan transparansi akurasi batas perizinan dan kelengkapan dokumentasi.",
+ "Prepared weekly and monthly progress reports to summarize findings and communicate challenges with supervisors.": "Menyusun laporan kemajuan mingguan dan bulanan untuk merangkum temuan dan menyampaikan kendala kepada supervisor.",
+ "Conducted hourly monitoring of air quality for 7 pollutant parameters and compiled daily Air Quality Index (AQI) reports with high attention to accuracy and consistency to support government policy evaluation.": "Memantau kualitas udara setiap jam untuk 7 parameter polutan dan menyusun laporan Indeks Standar Pencemar Udara (ISPU) harian dengan perhatian tinggi pada akurasi dan konsistensi untuk mendukung evaluasi kebijakan pemerintah.",
+ "Created maps of the distribution of air quality monitoring stations, which were adopted as a reference for planning new monitoring stations on the borders of all DKI Jakarta, using ArcGIS to support planning and governance decisions.": "Membuat peta sebaran stasiun pemantauan kualitas udara dengan ArcGIS yang dipakai sebagai acuan perencanaan stasiun pemantauan baru di perbatasan seluruh wilayah DKI Jakarta, mendukung keputusan perencanaan dan tata kelola.",
+ "Examined the long-term trends and fluctuation patterns of SO2 and CO concentrations and analyzed the strength of their relationship with meteorology using Python for analytical insight and performance evaluation.": "Menelaah tren jangka panjang dan pola fluktuasi konsentrasi SO2 dan CO serta menganalisis kekuatan hubungannya dengan meteorologi menggunakan Python untuk wawasan analitis dan evaluasi kinerja.",
+ "Presented reports to supervisors, combining technical analysis with actionable insights for air quality management.": "Mempresentasikan laporan kepada supervisor, menggabungkan analisis teknis dengan wawasan yang dapat ditindaklanjuti untuk pengelolaan kualitas udara.",
+ "Tools & skills": "Alat & keahlian",
+ "A long-term study of how meteorological factors interact with SO2 and CO concentrations in Jakarta between 2014 and 2024, using STL decomposition and cross-correlation (CCF).": "Studi jangka panjang tentang interaksi faktor meteorologi dengan konsentrasi SO2 dan CO di Jakarta pada 2014–2024, menggunakan dekomposisi STL dan korelasi silang (CCF).",
+ "A long-term study of SO2 and CO concentrations in Jakarta from 2014 to 2024 and how they interact with meteorological factors. STL decomposition separates trend, seasonal, and residual components, and the cross-correlation function (CCF) measures the lagged relationship between air quality and weather.": "Studi jangka panjang konsentrasi SO2 dan CO di Jakarta pada 2014–2024 dan interaksinya dengan faktor meteorologi. Dekomposisi STL memisahkan komponen tren, musiman, dan sisaan, sedangkan fungsi korelasi silang (CCF) mengukur hubungan berjeda antara kualitas udara dan cuaca.",
+ "Understand how strongly meteorological factors relate to SO2 and CO concentrations in Jakarta over an eleven-year period.": "Memahami seberapa kuat faktor meteorologi berhubungan dengan konsentrasi SO2 dan CO di Jakarta selama sebelas tahun.",
+ "STL decomposition": "Dekomposisi STL",
+ "Cross-correlation (CCF)": "Korelasi silang (CCF)",
+ "Environmental data analysis": "Analisis data lingkungan",
+ "@Method diagram of the thesis: air quality and meteorological data, STL decomposition, and CCF analysis": "@Diagram metode skripsi: data kualitas udara dan meteorologi, dekomposisi STL, dan analisis CCF",
+ "Team project at IPB · 2024": "Proyek tim di IPB · 2024",
+ "A health risk assessment (ARKL) of PM2.5 exposure for residents of five Jakarta regions, with spatial risk maps and a web-based ARKL calculator.": "Analisis risiko kesehatan lingkungan (ARKL) paparan PM2.5 bagi penduduk di lima wilayah Jakarta, dengan peta risiko spasial dan kalkulator ARKL berbasis web.",
+ "Evaluate the health risk of PM2.5 exposure for Jakarta residents and communicate it through maps, a poster, and a calculator.": "Mengevaluasi risiko kesehatan akibat paparan PM2.5 bagi penduduk Jakarta dan mengomunikasikannya lewat peta, poster, dan kalkulator.",
+ "Health risk assessment (ARKL)": "Analisis risiko kesehatan (ARKL)",
+ "Spatial analysis": "Analisis spasial",
+ "Seasonal analysis": "Analisis musiman",
+ "Web deployment": "Deployment web",
+ "ARKL calculator web page": "Halaman web kalkulator ARKL",
+ "Open the ARKL calculator": "Buka kalkulator ARKL",
+ "@Method diagram of the PM2.5 environmental health risk analysis": "@Diagram metode analisis risiko kesehatan lingkungan akibat PM2.5",
+ "Poster of the findings": "Poster temuan",
+ "Long-term Analysis of the Interaction of Meteorological Factors with SO2 and CO in Jakarta Using STL and CCF Methods (Case Study: 2014–2024)": "Analisis Jangka Panjang Interaksi Faktor Meteorologi dengan SO2 dan CO di Jakarta Menggunakan Metode STL dan CCF (Studi Kasus: 2014–2024)",
+ "A service that receives Instagram comments through a webhook, with a scheduled Graph API check for comments that were missed or detected as spam on the webhook path. Each comment is classified into one of three categories: complaint, not complaint, or can't answer. Complaints are routed straight to a DM template or passed on to the relevant team. Not-complaint comments are answered from the knowledge base of each product and brand. Comments that are not covered by the knowledge base go to a fallback path. Replies are built from the comment, caption, conversation history, and knowledge retrieved with RAG, using per-brand prompts and confidence levels to avoid unsupported product claims.": "Layanan yang menerima komentar Instagram lewat webhook, dengan pengecekan terjadwal lewat Graph API untuk komentar yang terlewat atau terdeteksi spam melalui jalur webhook. Setiap komentar diklasifikasikan ke dalam 3 kategori, yaitu complaint, not complaint, dan can't answer. Komentar complaint langsung diarahkan ke template DM atau penyampaian informasi ke pihak terkait. Komentar not complaint dijawab dengan pengetahuan database masing-masing produk dan brand. Komentar yang tidak ada di pengetahuan database masuk ke jalur fallback. Balasan dibuat dari komentar, caption, riwayat percakapan, dan pengetahuan yang diambil menggunakan RAG, memakai prompt per brand dan tingkat keyakinan agar tidak membuat klaim produk yang tidak didukung.",
+ "Reply to comments for several brands, each in its own voice, in real time and quickly on Instagram.": "Membalas komentar untuk beberapa brand dengan gaya bicara masing-masing secara real time dan cepat di media sosial Instagram.",
+ "Large Language Models (LLM)": "Large Language Model (LLM)",
+ "Automation": "Otomasi",
+ "Prompt engineering": "Perancangan prompt",
+ "Text classification (NLP)": "Klasifikasi teks (NLP)",
+ "CI/CD": "CI/CD",
+ "Cloud deployment": "Deployment cloud",
+ "A Python ETL that reads eligible data from BigQuery, filters, validates, and removes duplicates, determines the campaign and message template by segment or product, then inserts rows into the campaign queue in SQL Server. The connected blasting system handles delivery and status updates. It runs on a schedule through Gitea Actions and in Docker, with a rollback mode for safe testing.": "ETL Python yang membaca data yang memenuhi syarat dari BigQuery, memfilter, memvalidasi, dan menghapus duplikat, menentukan campaign dan template pesan berdasarkan segmen atau produk, lalu memasukkan baris ke antrean campaign di SQL Server. Sistem blasting yang terhubung menangani pengiriman dan pembaruan status. Berjalan terjadwal lewat Gitea Actions dan di Docker, dengan mode rollback untuk uji coba yang aman.",
+ "SQL": "SQL",
+ "Data cleaning": "Data cleaning",
+ "Data transformation": "Transformasi data",
+ "Database integration": "Integrasi database",
+ "A process that retrieves the monthly history of four KPIs, forecasts each through year-end with metric-specific logic tailored to the company's and business's needs, and reconciles the new and loyal customer forecasts across the product and channel hierarchy.": "Proses yang mengambil riwayat bulanan empat KPI, melakukan forecast masing-masing sampai akhir tahun dengan logika khusus per metrik yang disesuaikan dengan kebutuhan perusahaan dan bisnis, serta merekonsiliasi prakiraan pelanggan baru dan loyal sepanjang hierarki produk dan channel.",
+ "Produce consistent monthly KPI forecasts whose totals match across the hierarchy and make sense from the business side.": "Menghasilkan prakiraan KPI bulanan yang konsisten, jumlahnya cocok di seluruh hierarki, dan sesuai dari sisi bisnis.",
+ "Business data analysis": "Analisis data bisnis",
+ "Data preparation": "Data preparation",
+ "An Environmental Health Risk Assessment (ARKL) of PM2.5 exposure for residents across five regions of Jakarta in 2024. The team calculated non-carcinogenic risk (RQ) from PM2.5 concentrations and inhalation exposure parameters, mapped the risk for each region in ArcGIS, and built a web-based ARKL calculator.": "Analisis Risiko Kesehatan Lingkungan (ARKL) paparan PM2.5 bagi penduduk di lima wilayah Jakarta pada 2024. Tim menghitung risiko non-karsinogenik (RQ) dari konsentrasi PM2.5 dan parameter pajanan inhalasi, memetakan risikonya per wilayah dengan ArcGIS, dan membuat kalkulator ARKL berbasis web.",
+ "Team award certificate": "Sertifikat penghargaan tim",
+ "Pocket booklet, outside: what ARKL is and why it matters": "Buku saku, sisi luar: apa itu ARKL dan mengapa penting",
+ "Pocket booklet, inside: results and what we can do": "Buku saku, sisi dalam: hasil dan yang bisa kita lakukan",
+ "STL decomposition of SO2 at the five stations (one of several outputs)": "Dekomposisi STL SO2 di lima stasiun (salah satu dari beberapa output)",
+ "Cross-correlation of SO2 and CO with solar radiation, 2014–2024 (one of several outputs)": "Korelasi silang SO2 dan CO dengan radiasi matahari, 2014–2024 (salah satu dari beberapa output)",
+ "SO2 polar plot, 2024 (one of several outputs)": "Polar plot SO2, 2024 (salah satu dari beberapa output)",
+ "Show earlier experience": "Tampilkan pengalaman sebelumnya",
+ "Show less": "Tampilkan lebih sedikit",
+ "Selected work": "Karya pilihan",
+ "Undergraduate thesis · 2025": "Skripsi · 2025",
+ "Meteorology and air pollution in Jakarta": "Meteorologi dan polusi udara di Jakarta",
+ "Long-term analysis of how meteorological factors relate to SO2 and CO concentrations in Jakarta, using data from 2014 to 2024.": "Analisis jangka panjang hubungan faktor meteorologi dengan konsentrasi SO2 dan CO di Jakarta, menggunakan data 2014 hingga 2024.",
+ "View details": "Lihat detail",
+ "Research project · 2025–2026": "Proyek riset · 2025–2026",
+ "Short-term weather forecasting": "Prakiraan cuaca jangka pendek",
+ "Validated observations against three open-source weather models, then produced short-term forecasts with ensemble and MOS methods.": "Memvalidasi observasi terhadap tiga model cuaca open-source, lalu menghasilkan prakiraan jangka pendek dengan metode ensemble dan MOS.",
+ "Team project, RevoU Tech Academy · 2024": "Proyek tim, RevoU Tech Academy · 2024",
+ "Monthly KPI forecasting workflow": "Alur forecasting KPI bulanan",
+ "Process overview of how monthly business KPIs are forecast, validated, and prepared for reporting. Company data is not shown.": "Gambaran proses forecasting KPI bisnis bulanan, validasi, dan persiapan pelaporan. Data perusahaan tidak ditampilkan.",
+ "B.Sc. in Applied Meteorology": "Sarjana Sains (B.Sc.) Meteorologi Terapan",
+ "Bogor, Indonesia · GPA 3.43/4.00": "Bogor, Indonesia · IPK 3,43/4,00",
+ "Undergraduate thesis": "Skripsi",
+ "Learning": "Pembelajaran",
+ "View certificate": "Lihat sertifikat",
+ "Back to top": "Kembali ke atas",
+ "Close": "Tutup",
+ "Description": "Deskripsi",
+ "Objective": "Tujuan",
+ "Skills": "Keahlian",
+ "View code on GitHub": "Lihat kode di GitHub",
+ "Long-term analysis of Jakarta's SO2 and CO concentrations and their interaction with meteorological factors, using data from 2014 to 2024. The series are decomposed with STL, and the relationships are measured with cross-correlation.": "Analisis jangka panjang konsentrasi SO2 dan CO di Jakarta serta interaksinya dengan faktor meteorologi, menggunakan data 2014 hingga 2024. Data time series diuraikan dengan STL, dan hubungannya diukur dengan cross-correlation.",
+ "Understand how strongly meteorological factors relate to SO2 and CO concentrations over the long term.": "Memahami seberapa kuat faktor meteorologi berhubungan dengan konsentrasi SO2 dan CO dalam jangka panjang.",
+ "Time series analysis": "Analisis time series",
+ "Statistical analysis": "Analisis statistik",
+ "Exploratory data analysis": "Analisis data eksploratif",
+ "Observation data was processed and validated against the outputs of three open-source weather models. Short-term forecasts were then produced with ensemble and Model Output Statistics (MOS) methods.": "Data observasi diproses dan divalidasi terhadap keluaran tiga model cuaca open-source. Prakiraan jangka pendek kemudian dibuat dengan metode ensemble dan Model Output Statistics (MOS).",
+ "Evaluate forecast performance, uncertainty, and error patterns, and keep the analysis reproducible.": "Mengevaluasi kinerja prakiraan, ketidakpastian, dan pola kesalahan, serta menjaga analisis tetap dapat direproduksi.",
+ "Ensemble methods": "Metode ensemble",
+ "Data validation": "Validasi data",
+ "Time series forecasting": "Forecasting time series",
+ "Model evaluation": "Evaluasi model",
+ "Data visualization": "Visualisasi data",
+ "Dashboard development": "Pengembangan dashboard",
+ "Teamwork": "Kerja sama tim",
+ "Produce monthly KPI forecasts that support business planning and reporting.": "Menghasilkan forecasting KPI bulanan yang mendukung perencanaan dan pelaporan bisnis.",
+ "KPI forecasting": "Forecasting KPI",
+ "Business reporting": "Pelaporan bisnis",
+ "@Main navigation": "@Navigasi utama",
+ "@Portrait of Azzahra Amara": "@Potret Azzahra Amara",
+ "@Previous projects": "@Proyek sebelumnya",
+ "@Next projects": "@Proyek berikutnya",
+ "@Projects, scroll sideways": "@Proyek, gulir ke samping",
+ "@Language": "@Bahasa",
+ "@Graduation portrait of Azzahra Amara at IPB University": "@Foto wisuda Azzahra Amara di IPB University",
+ "@Schematic of a time series split into trend, seasonal and remainder": "@Skema time series yang diuraikan menjadi tren, musiman, dan sisa",
+ "@Schematic of model forecasts, their ensemble and observations": "@Skema prakiraan model, ensemble-nya, dan observasi",
+ "@Schematic of a dashboard with figures, a bar chart and a table": "@Skema dashboard dengan angka ringkasan, diagram batang, dan tabel",
+ "@Diagram of a KPI forecasting workflow from source data to reporting": "@Diagram alur forecasting KPI dari data sumber hingga pelaporan"
+};
+var LANG = "en";
+function tr(str) { return LANG === "id" && ID[str] ? ID[str] : str; }
+(function () {
+  var origText = new Map(), origAttr = new Map();
+  function norm(t) { return t.replace(/\s+/g, " ").trim(); }
+  function apply() {
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), n, nodes = [];
+    while ((n = w.nextNode())) {
+      var pt = n.parentElement; if (!pt) continue;
+      var tag = pt.tagName; if (tag === "SCRIPT" || tag === "STYLE" || pt.closest("[data-dyn]")) continue;
+      nodes.push(n);
+    }
+    nodes.forEach(function (node) {
+      if (!origText.has(node)) origText.set(node, node.nodeValue);
+      var o = origText.get(node), key = norm(o);
+      if (LANG === "id" && ID[key]) { var m = o.match(/^(\s*)[\s\S]*?(\s*)$/); node.nodeValue = m[1] + ID[key] + m[2]; }
+      else node.nodeValue = o;
+    });
+    document.querySelectorAll("[aria-label],[alt]").forEach(function (el) {
+      if (el.closest("[data-dyn]") || el.id === "dlg-img") return;
+      ["aria-label", "alt"].forEach(function (a) {
+        if (!el.hasAttribute(a)) return;
+        var rec = origAttr.get(el) || {}; if (!(a in rec)) rec[a] = el.getAttribute(a); origAttr.set(el, rec);
+        var k = "@" + rec[a]; el.setAttribute(a, LANG === "id" && ID[k] ? ID[k].slice(1) : rec[a]);
+      });
+    });
+  }
+  function set(l) {
+    LANG = l; document.documentElement.lang = l; apply();
+    document.querySelectorAll("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === l)); });
+    try { localStorage.setItem("lang", l); } catch (e) {}
+    if (window.refreshDialog) window.refreshDialog();
+  }
+  document.querySelectorAll("[data-lang]").forEach(function (b) { b.addEventListener("click", function () { set(b.getAttribute("data-lang")); }); });
+  var saved = null; try { saved = localStorage.getItem("lang"); } catch (e) {}
+  if (saved === "id") set("id");
+})();
+</script>
+<!-- Visitor counter (privacy-friendly, no cookies): create a free site at goatcounter.com, replace CODE, then remove this comment.
+<script data-goatcounter="https://CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+-->
+</body>
+</html>
